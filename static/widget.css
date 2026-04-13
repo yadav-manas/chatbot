@@ -147,3 +147,47 @@
   flex-shrink: 0;
 }
 #sh-send-btn svg { width: 18px; height: 18px; fill: #fff; }
+
+/* Responsive Media Queries */
+
+/* Tablet & Smaller Devices */
+@media (max-width: 768px) {
+  #sh-chat-window {
+    width: 320px;
+    height: 420px;
+    bottom: 80px;
+    right: 16px;
+  }
+  #sh-chat-bubble {
+    bottom: 16px;
+    right: 16px;
+  }
+}
+
+/* Mobile Devices (Full screen when open) */
+@media (max-width: 480px) {
+  #sh-chat-window {
+    width: 100%;
+    height: 100%;
+    bottom: 0 !important;
+    right: 0 !important;
+    border-radius: 0;
+    max-height: 100%;
+  }
+  
+  #sh-chat-header {
+    border-radius: 0;
+    /* Adds safe area insect padding for mobile notches (e.g. iPhone) */
+    padding-top: max(14px, env(safe-area-inset-top));
+  }
+  
+  #sh-input-area {
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
+
+  #sh-chat-bubble {
+    bottom: 16px;
+    right: 16px;
+    z-index: 9000;
+  }
+}
